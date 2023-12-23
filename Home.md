@@ -4,7 +4,8 @@
 
 *Download and install Virtual Box
 
-![Screenshot from 2023-12-06 01-59-22](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b431c83e-681f-43aa-908b-ca8e1fafbc2e)
+![WhatsApp Image 2023-12-23 at 1 22 58 AM](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/d094b483-6add-4eb5-989a-e410735749cb)
+
 
 2) 
 *Install Git 
