@@ -1,0 +1,44 @@
+# Assingment# -1# 
+
+1)
+
+*Download and install Virtual Box
+
+![Screenshot from 2023-12-06 01-59-22](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b431c83e-681f-43aa-908b-ca8e1fafbc2e)
+
+2) 
+*Install Git 
+file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-38-26.png
+*Create git hub account
+file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-48-50.png
+*Create a repository with reg no. as a name
+file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-50-33.png
+*Create a file name in the format register_no.txt
+[image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/9df51193-03fd-4f35-968e-bd7583aa654c)
+*Add the file to the staging area
+[image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/933a06aa-a850-4559-bbac-1df153402983)
+*Commit file to Created repository
+![commit](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/cc7b94ce-36c3-46df-9c75-09da520868bd)
+*Push the file in the created Repo
+![push](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/37f7a696-34b8-45f0-99c6-0a4b195ad0ad)
+
+3)
+*Download and install jenkins
+file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06-26.png
+*Configure the Jenkins
+![Screenshot from 2023-12-02 04-43-02](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/e8e4a4d3-57a3-4c49-9b47-425b1fe73eab)
+*Create a Free Style Project with name as ur reg.no and display ur reg.no using echo commond
+![Screenshot from 2023-12-03 23-07-54](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/f10c3255-6ff4-4456-b343-2c81a2c3891b)
+4)
+*Deploy the Created App localy and test
+![Screenshot from 2023-12-03 08-02-05](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/0ac36dc0-b96c-4fce-a2da-24a029e3e956)
+*Push The created app in the github
+![react ](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c4429349-1b2a-446e-8365-d39c2edb0a8d)
+
+
+
+
+
+
+
+
