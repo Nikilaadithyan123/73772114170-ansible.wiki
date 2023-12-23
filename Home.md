@@ -12,9 +12,11 @@
 ![Screenshot from 2023-12-23 01-06-26](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/8a1d539a-4bc1-44a7-9753-535b95a9f811)
 
 *Create git hub account
-file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-48-50.png
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b86c7fe2-e41a-45e2-9042-249ec07b0250)
+
 *Create a repository with reg no. as a name
-file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-50-33.png
+![Screenshot from 2023-12-03 01-28-50](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c03dd992-7724-4cbc-bac7-23af5327d8cb)
+
 *Create a file name in the format register_no.txt
 [image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/9df51193-03fd-4f35-968e-bd7583aa654c)
 *Add the file to the staging area
