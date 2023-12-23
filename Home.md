@@ -39,6 +39,18 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 *Push The created app in the github
 ![react ](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c4429349-1b2a-446e-8365-d39c2edb0a8d)
 
+# ASSINGMENT-2
+
+
+1)Ansible
+
+*Download and install ansible 
+
+![Screenshot from 2023-12-23 07-51-49](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/10acb858-3292-4007-bc8d-d52dabf50ba3)
+
+*Write a Play Book To perform following
+
+
 
 
 
