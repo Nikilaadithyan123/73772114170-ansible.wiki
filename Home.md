@@ -9,7 +9,8 @@
 
 2) 
 *Install Git 
-file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-38-26.png
+![Screenshot from 2023-12-23 01-06-26](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/8a1d539a-4bc1-44a7-9753-535b95a9f811)
+
 *Create git hub account
 file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2000-48-50.png
 *Create a repository with reg no. as a name
