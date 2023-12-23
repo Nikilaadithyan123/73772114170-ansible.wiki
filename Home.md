@@ -52,7 +52,40 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 ![WhatsApp Image 2023-12-23 at 8 09 33 AM](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/410f5f15-326f-4f65-883f-bf315df80727)
 
 *Commit Ansible Play Book to The git hub repo
+
 ![Screenshot from 2023-12-03 01-28-50](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/3d701622-aeca-46d5-9829-4adce4831aa0)
+
+
+2) Docker
+
+
+*Download and install Docker 
+
+![Screenshot from 2023-12-23 08-27-04](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/0ec64fa3-2e1c-494d-98c3-83ace303b958)
+
+
+*Login With Personal Mail ID in Docker Hub
+
+![Screenshot from 2023-12-23 08-33-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b7982978-fe1d-4a32-99a4-963a7045a060)
+
+* To Push The Alphine Image In Docker Hub
+
+
+![Screenshot from 2023-12-07 01-45-52](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c6ceb224-8bed-495c-b8ab-1c8e2933df3e)
+
+
+
+
+
+4)Prometheus
+
+*Download and install Prometheus 
+
+
+![Screenshot from 2023-12-23 08-23-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/86a84298-4f5c-4c06-8dcc-23117bf5da80)
+
+
+*
 
 
 
