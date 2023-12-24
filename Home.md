@@ -18,11 +18,14 @@
 
 # *Create a repository with reg no. as a name
 
-![Screenshot from 2023-12-03 01-28-50](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c03dd992-7724-4cbc-bac7-23af5327d8cb)
+![Screenshot from 2023-12-23 23-41-04](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/235888d7-bac4-4991-9706-950b6bd3da2c)
+
+
 
 # *Create a file name in the format register_no.txt
 
-[image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/9df51193-03fd-4f35-968e-bd7583aa654c)
+![Screenshot from 2023-12-23 23-41-04](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b052e0d7-2c85-4869-9d08-46c266e438cb)
+
 
 # *Add the file to the staging area
 
