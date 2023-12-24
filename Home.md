@@ -49,7 +49,9 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 ![Screenshot from 2023-12-23 07-51-49](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/10acb858-3292-4007-bc8d-d52dabf50ba3)
 
 *Write a Play Book To perform following
-![WhatsApp Image 2023-12-23 at 8 09 33 AM](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/410f5f15-326f-4f65-883f-bf315df80727)
+
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/0e576b80-d283-498d-bb4c-e2dca2a635a6)
+
 
 *Commit Ansible Play Book to The git hub repo
 
