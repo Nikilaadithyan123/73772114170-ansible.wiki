@@ -24,7 +24,8 @@
 
 # *Create a file name in the format register_no.txt
 
-![Screenshot from 2023-12-23 23-41-04](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b052e0d7-2c85-4869-9d08-46c266e438cb)
+![Screenshot from 2023-12-23 23-41-04](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/bc99e8bc-139d-478b-840b-4598a6c8b18b)
+
 
 
 # *Add the file to the staging area
