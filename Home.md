@@ -75,7 +75,8 @@
 
 # *Write a Play Book To perform following
 
-![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c7458e33-09b8-4c47-b560-6c250baa064e)
+![Screenshot from 2023-12-24 02-43-53](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/a56b4b80-6c1c-472f-913a-9b6c00dffd92)
+
 
 
 
