@@ -164,6 +164,8 @@ https://www.linkedin.com/posts/activity-7144683986261278720-FAC1?utm_source=shar
 
 8) Dev. Post 
 
+https://dev.to/nikilaadithyan123/kbernetes-58pb
+
 
 
 
