@@ -62,6 +62,10 @@
 
 ![react ](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c4429349-1b2a-446e-8365-d39c2edb0a8d)
 
+6)Video Creation 
+
+https://drive.google.com/file/d/1WithG4K9s98sLaZmGNgy61h0Ga5k1eEq/view?usp=drive_link
+
 
 
 # ASSINGMENT-2
@@ -146,6 +150,19 @@
 
 ![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/4fd5adde-e1a5-4d43-abba-efb33f04f588)
 
+5) Poster Design
+
+https://drive.google.com/file/d/1oTXVWr20z8RhqBXgmavA9OeYDLOWDyQq/view?usp=drive_link
+
+6)PPT 
+
+https://docs.google.com/presentation/d/13_PklNdwnGk6pJbJuCYw_tOKwSG6BOwr/edit?usp=drive_link&ouid=115130927038572801664&rtpof=true&sd=true
+
+7)Linked In Post Link
+
+https://www.linkedin.com/posts/activity-7144683986261278720-FAC1?utm_source=share&utm_medium=member_desktop
+
+8) Dev. Post 
 
 
 
