@@ -30,7 +30,8 @@
 
 # *Add the file to the staging area
 
-[image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/933a06aa-a850-4559-bbac-1df153402983)
+![Screenshot from 2023-12-23 23-49-03](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/6a21a7f7-e5a3-4c40-b8be-e262547499c0)
+
 
 # *Commit file to Created repository
 
