@@ -43,7 +43,8 @@
 3)
 # *Download and install jenkins
 
-file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06-26.png
+![Screenshot from 2023-12-23 23-52-01](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/a60f07ac-c7ff-4ea6-848f-dbf09558725b)
+
 
 # *Configure the Jenkins
 
