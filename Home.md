@@ -105,8 +105,8 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 
 *Download and Install Grafana 
 
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/29cfc2cc-b7a3-4ae1-897c-2cafac411dcf)
 
-![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/00fd0d56-49fe-4e2b-8e93-e75443895d04)
 
 
 *Configure Prometheus as Data Source in Grafana 
