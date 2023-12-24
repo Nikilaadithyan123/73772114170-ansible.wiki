@@ -85,8 +85,9 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 ![Screenshot from 2023-12-23 08-23-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/86a84298-4f5c-4c06-8dcc-23117bf5da80)
 
 
-*
+*Configure Prometheus 
 
+![Screenshot from 2023-12-23 08-23-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/90603e44-cacc-4ade-acf9-2c8363a010cb)
 
 
 
