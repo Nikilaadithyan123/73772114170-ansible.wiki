@@ -81,13 +81,42 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 
 *Download and install Prometheus 
 
+![Screenshot from 2023-12-23 22-38-22](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/88db727c-ef21-460c-b13f-b56a79a9e0f8)
 
-![Screenshot from 2023-12-23 08-23-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/86a84298-4f5c-4c06-8dcc-23117bf5da80)
 
 
 *Configure Prometheus 
 
 ![Screenshot from 2023-12-23 08-23-24](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/90603e44-cacc-4ade-acf9-2c8363a010cb)
+
+
+*Confirm The Prometheus is Up And Running by accessing it's web interface
+
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/b05d45f0-4b18-4165-9280-3c3d6b01dec5)
+
+
+
+4)Grafana
+
+*Download and Install Grafana 
+
+
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/00fd0d56-49fe-4e2b-8e93-e75443895d04)
+
+
+*Configure Prometheus as Data Source in Grafana 
+
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/5308ba6e-b0f2-44a0-925b-435b6f6ba568)
+
+
+
+*Create a Dashboard in Grafana
+
+
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/4fd5adde-e1a5-4d43-abba-efb33f04f588)
+
+
+
 
 
 
