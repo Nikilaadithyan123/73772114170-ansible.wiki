@@ -50,12 +50,15 @@ file:///home/osboxes/Pictures/Screenshots/Screenshot%20from%202023-12-23%2001-06
 
 *Write a Play Book To perform following
 
-![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/0e576b80-d283-498d-bb4c-e2dca2a635a6)
+![image](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/c7458e33-09b8-4c47-b560-6c250baa064e)
+
 
 
 *Commit Ansible Play Book to The git hub repo
 
-![Screenshot from 2023-12-03 01-28-50](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/3d701622-aeca-46d5-9829-4adce4831aa0)
+![Screenshot from 2023-12-06 12-28-11](https://github.com/Nikilaadithyan123/73772114170-ansible/assets/146072604/3032e43a-1a96-4884-b041-ebe585093374)
+
+
 
 
 2) Docker
